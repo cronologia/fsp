@@ -435,6 +435,7 @@ main a[href^="http"] { overflow-wrap: anywhere; }
   .al-favourable .al-node-status, .al-favourable .al-status { color: #7fd1a0; }
   .al-negative .al-node-status, .al-negative .al-status { color: #f0a0ab; }
   .al-inconclusive .al-node-status, .al-inconclusive .al-status,
+  .al-outcome-unknown .al-node-status, .al-outcome-unknown .al-status,
   .al-reported-undocumented .al-node-status, .al-reported-undocumented .al-status { color: #e3c77a; }
   .al-pending .al-node-status, .al-pending .al-status { color: #8cc8e6; }
   .al-adjacent .al-node-status, .al-adjacent .al-status { color: #c3a9e8; }
