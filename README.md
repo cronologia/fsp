@@ -171,8 +171,8 @@ follow-up step done by editing `data/forum.json`.
 
 This is a **work in progress** compiled from public secondary sources. Host cities and years
 are well attested; exact dates and edition numbers vary between sources and are flagged as
-unverified where appropriate. The complete list of the 48 founding organizations is not yet
-fully sourced. **Corrections against primary sources are welcome** — open an issue or a PR.
+unverified where appropriate. The 48 founding organizations are listed from
+the participant roster in Pomar & Regalado (2013). **Corrections against primary sources are welcome** — open an issue or a PR.
 
 ## License
 

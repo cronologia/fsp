@@ -76,8 +76,17 @@
       "name": "Santiago Peña",
       "party": "ANR-Partido Colorado",
       "start": "2023",
+      "end": "2026",
+      "fsp": false,
+      "notes": "Removed by the Senate on 6 November 2026, which found Peña guilty of poor performance of duties (“mal desempeño”) in an impeachment trial, by unanimous vote of the senators present. Peña's lawyers reserved the right to challenge the trial, arguing it was void."
+    },
+    {
+      "name": "Pedro Alliana",
+      "party": "ANR-Partido Colorado",
+      "start": "2026",
       "end": "present",
-      "fsp": false
+      "fsp": false,
+      "notes": "Vice-president until then; sworn in before both chambers of Congress on 6 November 2026 to complete the 2023–2028 term."
     }
   ],
   "supremeCourt": {
@@ -90,7 +99,9 @@
     "https://en.wikipedia.org/wiki/List_of_presidents_of_Paraguay",
     "https://en.wikipedia.org/wiki/Guas%C3%BA_Front",
     "https://en.wikipedia.org/wiki/Fernando_Lugo",
-    "https://oceansur.com/catalogo/titulos/encuentros-y-desencuentros-de-la-izquierda-latinoa"
+    "https://oceansur.com/catalogo/titulos/encuentros-y-desencuentros-de-la-izquierda-latinoa",
+    "https://www.senado.gov.py/index.php/menu-dircom/sub-menu-noticias-presidencia/senado-destituye-a-santiago-pena-por-juicio-politico.html",
+    "https://www.senado.gov.py/index.php/menu-dircom/sub-menu-noticias-presidencia/pedro-alliana-juro-como-nuevo-presidente-de-la-republica.html"
   ],
   "fspMembershipSources": [
     "https://es.wikipedia.org/wiki/Foro_de_S%C3%A3o_Paulo",

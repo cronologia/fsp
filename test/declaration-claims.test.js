@@ -209,8 +209,8 @@ test('the first declaration to name Chávez is 2000', () => {
 // ---------------------------------------------------------------------------
 
 test('the 2005 declaration corroborates the numbered sequence, Quito 2003 included', () => {
-  // meetings[] records Quito 2003 as outside the official numbered sequence,
-  // on the authority of the declarations book's chapter numbering. The 2005
+  // meetings[] has no 2003 row: the encuentro assigned to Quito was never held
+  // (Pomar & Regalado 2013, p. 145). The 2005
   // declaration says so in its own voice: twelve encuentros in fifteen years,
   // and it lists them.
   const d2005 = DOCS.find((d) => d.year === 2005).text;

@@ -10,7 +10,7 @@ The **Foro de São Paulo** (Portuguese; Spanish/English: *São Paulo Forum*) is 
 conference of **left-wing political parties and organizations of Latin America
 and the Caribbean**.
 
-- **Founded:** 1–4 July 1990, at the Hotel Danúbio in São Paulo, Brazil.
+- **Founded:** 2–4 July 1990 (Pomar & Regalado 2013; some sources say 1–4), at the Hotel Danúbio in São Paulo, Brazil.
 - **Convened by:** the Brazilian Workers' Party (*Partido dos Trabalhadores*, PT),
   on the initiative of Luiz Inácio Lula da Silva.
 - **Original name:** *Encontro de Partidos e Organizações de Esquerda da América
@@ -55,7 +55,7 @@ Puebla**. It was not. They are distinct, coexisting organizations:
 | Venezuela/Cuba/Bolivia | included | largely excluded |
 | Status | active | active |
 
-Both met side by side in Tegucigalpa in June 2024. Related allied networks
+Both gathered in Tegucigalpa in June 2024, in sessions announced as separate. Related allied networks
 include the **World Social Forum** (the movement/civil-society counterpart, born
 in Porto Alegre in 2001), the **Progressive International** and **CELAC Social**.
 Keep these distinctions intact in the data.
@@ -73,12 +73,13 @@ Keep these distinctions intact in the data.
 
 ## Known data gaps (see GitHub issues)
 
-Meeting **editions and dates are now verified** (1990–2024); Quito 2003 is
-recorded as unnumbered (not in the official series). Remaining open work is
+Meeting **editions are verified** (1990–2024); two date spans stay open: the
+opening day of São Paulo 2005 and the closing day of Tegucigalpa 2024. There was
+**no encuentro in Quito in 2003**: the XII was assigned there but never held, and
+only the Working Group met (Pomar & Regalado 2013, pp. 145, 157). The **FSLN was
+not at the 1990 founding meeting** (same book, p. 10). Remaining open work is
 tracked as GitHub issues:
 
-- The **48 founding organizations** (1990) — the source is now located (Regalado,
-  *Encuentros y desencuentros*, pp. 264–265); needs transcription (#2).
 - The full **member roster** + ambiguous affiliations (#4); verifying each
   **armed group's** Forum participation (#95); **regional-bodies** primary docs
   and the **World Social Forum** connection (#93); a standing **data-quality

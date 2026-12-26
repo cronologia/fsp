@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "http://archive.ipu.org/parline-e/reports/arc/2095_13.htm": {
       "archiveUrl": "https://web.archive.org/web/20240623200652/http://archive.ipu.org/parline-e/reports/arc/2095_13.htm",
@@ -1254,6 +1254,12 @@
       "fresh": false,
       "checkedAt": "2026-07-20T07:44:28.703Z"
     },
+    "https://vermelho.org.br/wp-content/uploads/2024/07/Declaracion-Final-XXVII-Encuentro-del-FSP.pdf": {
+      "refId": "declaracion-xxvii-2024",
+      "archiveUrl": "https://web.archive.org/web/20261112192751/https://vermelho.org.br/wp-content/uploads/2024/07/Declaracion-Final-XXVII-Encuentro-del-FSP.pdf",
+      "timestamp": "20261112192751",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.amazon.com/Foro-S%C3%A3o-Paulo-latino-americano-Portuguese/dp/8595071861": {
       "archiveUrl": "https://web.archive.org/web/20260713000047/https://www.amazon.com/Foro-S%C3%A3o-Paulo-latino-americano-Portuguese/dp/8595071861",
       "timestamp": "20260713000047",
@@ -1292,6 +1298,12 @@
       "archiveUrl": "https://web.archive.org/web/20260824051025/https://www.cadena3.com/noticia/siempre-juntos/como-fue-la-composicion-del-maximo-tribunal-desde-cfk-hasta-milei_407707",
       "timestamp": "20260824051025",
       "checkedAt": "2026-08-31"
+    },
+    "https://www.camara.leg.br/noticias/1313705-lula-e-reeleito-presidente-com-quase-52-dos-votos-validos-no-2o-turno": {
+      "refId": "camara-br-lula-2026",
+      "archiveUrl": "https://web.archive.org/web/20261122072241/https://www.camara.leg.br/noticias/1313705-lula-e-reeleito-presidente-com-quase-52-dos-votos-validos-no-2o-turno",
+      "timestamp": "20261122072241",
+      "checkedAt": "2026-12-26"
     },
     "https://www.cancilleria.gob.ar/es/actualidad/comunicados/esta-semana-se-reune-el-foro-de-sao-paulo-en-buenos-aires": {
       "archiveUrl": "https://web.archive.org/web/20260117110026/https://www.cancilleria.gob.ar/es/actualidad/comunicados/esta-semana-se-reune-el-foro-de-sao-paulo-en-buenos-aires",
@@ -1417,6 +1429,12 @@
       "archiveUrl": "https://web.archive.org/web/20260515203341/http://erealizacoes.com.br/",
       "timestamp": "20260515203341",
       "checkedAt": "2026-08-03"
+    },
+    "https://www.european-left.org/wp-content/uploads/2024/07/INFORME_MISION_GT_FSP_HONDURAS_2024_7_2.pdf": {
+      "refId": "pie-tegucigalpa-2024",
+      "archiveUrl": "https://web.archive.org/web/20260212165835/https://www.european-left.org/wp-content/uploads/2024/07/INFORME_MISION_GT_FSP_HONDURAS_2024_7_2.pdf",
+      "timestamp": "20260212165835",
+      "checkedAt": "2026-12-26"
     },
     "https://www.everycrsreport.com/reports/IF10581.html": {
       "archiveUrl": "https://web.archive.org/web/20251206050858/https://www.everycrsreport.com/reports/IF10581.html",
@@ -1649,11 +1667,35 @@
       "fresh": false,
       "checkedAt": "2026-07-19T10:38:03.488Z"
     },
+    "https://www.senado.gov.co/index.php/el-senado/noticias/7506-como-fue-la-sesion-del-congreso-en-pleno-en-la-que-se-posesiono-abelardo-de-la-espriella": {
+      "refId": "senado-co-posesion-2026",
+      "archiveUrl": "https://web.archive.org/web/20260808155406/https://senado.gov.co/index.php/el-senado/noticias/7506-como-fue-la-sesion-del-congreso-en-pleno-en-la-que-se-posesiono-abelardo-de-la-espriella",
+      "timestamp": "20260808155406",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.senado.gov.py/index.php/menu-dircom/sub-menu-noticias-presidencia/pedro-alliana-juro-como-nuevo-presidente-de-la-republica.html": {
+      "refId": "senado-py-alliana-2026",
+      "archiveUrl": "https://web.archive.org/web/20261221213945/https://www.senado.gov.py/index.php/menu-dircom/sub-menu-noticias-presidencia/pedro-alliana-juro-como-nuevo-presidente-de-la-republica.html",
+      "timestamp": "20261221213945",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.senado.gov.py/index.php/menu-dircom/sub-menu-noticias-presidencia/senado-destituye-a-santiago-pena-por-juicio-politico.html": {
+      "refId": "senado-py-destitucion-2026",
+      "archiveUrl": "https://web.archive.org/web/20261208133328/https://www.senado.gov.py/index.php/menu-dircom/sub-menu-noticias-presidencia/senado-destituye-a-santiago-pena-por-juicio-politico.html",
+      "timestamp": "20261208133328",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.voltairenet.org/article154638.html": {
       "archiveUrl": "https://web.archive.org/web/20250818142150/https://www.voltairenet.org/article154638.html",
       "timestamp": "20250818142150",
       "status": "200",
       "checkedAt": "2026-07-11T23:07:57.731Z"
+    },
+    "https://www.wbtv.com/2026/04/07/venezuelas-delcy-rodrguez-remains-acting-president-after-her-initial-90-day-appointment-expired/": {
+      "refId": "ap-rodriguez-2026",
+      "archiveUrl": "https://web.archive.org/web/20260408105417/https://www.wbtv.com/2026/04/07/venezuelas-delcy-rodrguez-remains-acting-president-after-her-initial-90-day-appointment-expired/",
+      "timestamp": "20260408105417",
+      "checkedAt": "2026-12-26"
     },
     "https://www.youtube.com/@RadioVox1029": {
       "archiveUrl": "https://web.archive.org/web/20250717231029/https://www.youtube.com/@radiovox1029",
