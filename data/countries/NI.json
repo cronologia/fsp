@@ -2,7 +2,7 @@
   "country": "Nicaragua",
   "code": "NI",
   "fspParty": "Frente Sandinista de Liberación Nacional (FSLN)",
-  "fspStatus": "founding member",
+  "fspStatus": "member (not at the 1990 founding meeting)",
   "fspPresidents": [
     "Daniel Ortega"
   ],
@@ -136,13 +136,14 @@
     "justicesNote": "The CSJ (16 magistrates) is FSLN-aligned; individual members are not itemized here."
   },
   "sources": [
-    "https://en.wikipedia.org/wiki/Supreme_Court_of_Justice_(Nicaragua)"
+    "https://en.wikipedia.org/wiki/Supreme_Court_of_Justice_(Nicaragua)",
+    "https://diegoazziufabc.wordpress.com/wp-content/uploads/2018/08/livro-foro-de-sao-paulo-roberto-regalado-e-valter-pomar-compl.pdf"
   ],
   "fspParties": {
     "current": [
       "Frente Sandinista de Liberación Nacional (FSLN)"
     ],
-    "note": "The FSLN is Nicaragua's FSP founding member."
+    "note": "The FSLN is Nicaragua's FSP member. It was not at the 1990 founding meeting; it was then invited onto the organizing committee of the second meeting (1991), per Pomar & Regalado's 2013 history."
   },
   "legislativeControl": [
     {

@@ -53,9 +53,17 @@
       "name": "Gustavo Petro",
       "party": "Pacto Histórico / Colombia Humana",
       "start": "2022",
-      "end": "present",
+      "end": "2026",
       "fsp": true,
-      "notes": "First left president of Colombia. FSP membership of the Pacto Histórico coalition as such is not established here (to verify): its constituent Polo Democrático Alternativo and Partido Comunista Colombiano appear in Regalado's 2007 FSP roster, and forodesaopaulo.org published a solidarity statement with Petro and the Pacto Histórico. Petro's political lineage runs through the M-19 (see Armed movements) and the Polo Democrático. His term ends on 7 August 2026: Abelardo de la Espriella (Movimiento de Salvación Nacional) defeated Iván Cepeda (Pacto Histórico) in the 21 June 2026 runoff by 0.96 points — the narrowest presidential runoff in Colombian history; the CNE certified the result on 24 June, Cepeda conceded the same day, and Petro recognized the result while alleging fraud (his characterization). The inauguration is scheduled for 7 August 2026 and had not yet occurred as of this dataset's date."
+      "notes": "First left president of Colombia. FSP membership of the Pacto Histórico coalition as such is not established here (to verify): its constituent Polo Democrático Alternativo and Partido Comunista Colombiano appear in Regalado's 2007 FSP roster, and forodesaopaulo.org published a solidarity statement with Petro and the Pacto Histórico. Petro's political lineage runs through the M-19 (see Armed movements) and the Polo Democrático. His term ended on 7 August 2026: Abelardo de la Espriella (Movimiento de Salvación Nacional) defeated Iván Cepeda (Pacto Histórico) in the 21 June 2026 runoff by 0.96 points — the narrowest presidential runoff in Colombian history; the CNE certified the result on 24 June, Cepeda conceded the same day, and Petro recognized the result while alleging fraud (his characterization)."
+    },
+    {
+      "name": "Abelardo de la Espriella",
+      "party": "Movimiento de Salvación Nacional",
+      "start": "2026",
+      "end": "present",
+      "fsp": false,
+      "notes": "Sworn in on 7 August 2026 by Congress in plenary, in Cali; the Colombian Senate gives the term as running to 7 August 2030."
     }
   ],
   "supremeCourt": {
@@ -71,7 +79,8 @@
     "https://oceansur.com/catalogo/titulos/encuentros-y-desencuentros-de-la-izquierda-latinoa",
     "https://www.financecolombia.com/colombias-electoral-authority-certifies-new-congress-confirming-seat-distribution/",
     "https://colombiaone.com/2026/07/20/colombia-swears-in-new-congress-as-2026-2030-legislative-period-begins/",
-    "https://en.wikipedia.org/wiki/2026_Colombian_presidential_election"
+    "https://en.wikipedia.org/wiki/2026_Colombian_presidential_election",
+    "https://www.senado.gov.co/index.php/el-senado/noticias/7506-como-fue-la-sesion-del-congreso-en-pleno-en-la-que-se-posesiono-abelardo-de-la-espriella"
   ],
   "fspMembershipSources": [
     "https://es.wikipedia.org/wiki/Foro_de_S%C3%A3o_Paulo",

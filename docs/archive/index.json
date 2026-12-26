@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generatedBy": "scripts/archive-docs.js",
-    "lastRun": "2026-09-21T10:10:17.559Z",
+    "lastRun": "2026-12-26T14:07:39.644Z",
     "note": "Local preserved copies of every reference, grouped by type. build.js links these as \"saved copy\" and publishes them under docs/archive/. See README.md for provenance. Do not hand-edit."
   },
   "docs": {
@@ -263,11 +263,59 @@
     "conspiracao-portas-abertas-2008": {
       "path": "book/conspiracao-portas-abertas-2008.html",
       "state": "failed",
-      "error": "too small (2003b)"
+      "error": "HTTP 403"
     },
     "keyes-pena-esclusa-2009": {
       "path": "video/keyes-pena-esclusa-2009.html",
       "bytes": 1067092,
+      "state": "ok"
+    },
+    "declaracion-xxvii-2024": {
+      "path": "primary/declaracion-xxvii-2024.pdf",
+      "bytes": 161726,
+      "source": "live",
+      "state": "ok"
+    },
+    "pie-tegucigalpa-2024": {
+      "path": "report/pie-tegucigalpa-2024.pdf",
+      "bytes": 158975,
+      "source": "live",
+      "state": "ok"
+    },
+    "senado-co-posesion-2026": {
+      "path": "primary/senado-co-posesion-2026.html",
+      "bytes": 70476,
+      "source": "live",
+      "state": "ok"
+    },
+    "senado-py-destitucion-2026": {
+      "path": "primary/senado-py-destitucion-2026.html",
+      "bytes": 44609,
+      "source": "live",
+      "state": "ok"
+    },
+    "senado-py-alliana-2026": {
+      "path": "primary/senado-py-alliana-2026.html",
+      "bytes": 42510,
+      "source": "live",
+      "state": "ok"
+    },
+    "camara-br-lula-2026": {
+      "path": "primary/camara-br-lula-2026.html",
+      "bytes": 61777,
+      "source": "live",
+      "state": "ok"
+    },
+    "ap-rodriguez-2026": {
+      "path": "news/ap-rodriguez-2026.html",
+      "bytes": 175507,
+      "source": "live",
+      "state": "ok"
+    },
+    "nbc-rodriguez-2026": {
+      "path": "news/nbc-rodriguez-2026.html",
+      "bytes": 481269,
+      "source": "live",
       "state": "ok"
     }
   }
