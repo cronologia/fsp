@@ -65,7 +65,7 @@ governing coalition; `opposition` = out of government; `single-party` = one-part
 - **Dominican Republic** (PLD): 1990–1996: **opposition** · 1996–2020: **majority** · 2020–present: **opposition**
 - **Peru** (PNP): 1990–2011: **opposition** · 2011–2016: **plurality** · 2016–2021: **opposition** · 2021–2022: **plurality** · 2022–2026: **opposition** · 2026–present: **minority**
 - **Paraguay** (—): 1990–2008: **opposition** · 2008–2012: **minority** · 2012–present: **opposition**
-- **Colombia** (PCC / UP / Polo): 1990–2022: **opposition** · 2022–2026: **plurality** · 2026–present: **plurality**
+- **Colombia** (PCC / UP / Polo): 1990–2022: **opposition** · 2022–2026: **plurality** · 2026–present: **opposition**
 - **Cuba** (PCC): 1990–present: **single-party**
 
 ## Member parties
